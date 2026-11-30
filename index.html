@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Verdikt — demo</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">Verdikt</a><span class="tag">demo somente leitura</span></div></header>
+<div class="notice"><div class="wrap">Esta é uma vitrine estática: não há login, busca em catálogos externos nem gravação de notas. Itens com o selo “Dados de demonstração” são fictícios.</div></div>
+<main class="wrap">
+<h1>Catálogo</h1>
+<p class="muted">9 obras no retrato atual.</p>
+<div class="filters"><button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="SERIES" aria-pressed="false">Série</button><button type="button" data-filter="MOVIE" aria-pressed="false">Filme</button><button type="button" data-filter="ANIME" aria-pressed="false">Anime</button><button type="button" data-filter="GAME" aria-pressed="false">Jogo</button><button type="button" data-filter="MANGA" aria-pressed="false">Mangá</button><button type="button" data-filter="BOOK" aria-pressed="false">Livro</button></div>
+<ul class="grid">
+<li class="card" data-type="SERIES"><a href="obra/modern-family/">
+<div><span class="badge">Série</span></div>
+<h3>Modern Family</h3>
+<span class="muted small">2009</span>
+<span class="small"><span class="muted">Sem avaliações</span></span>
+</a></li>
+<li class="card" data-type="MOVIE"><a href="obra/plano-em-familia/">
+<div><span class="badge">Filme</span></div>
+<h3>Plano em Família</h3>
+<span class="muted small">2023</span>
+<span class="small"><span class="muted">Sem avaliações</span></span>
+</a></li>
+<li class="card" data-type="MOVIE"><a href="obra/plano-em-familia-2/">
+<div><span class="badge">Filme</span></div>
+<h3>Plano em Família 2</h3>
+<span class="muted small">2025</span>
+<span class="small"><span class="muted">Sem avaliações</span></span>
+</a></li>
+<li class="card" data-type="MOVIE"><a href="obra/as-ultimas-luzes-de-aurora-demo/">
+<div><span class="badge">Filme</span><span class="badge demo">Dados de demonstração</span></div>
+<h3>As Últimas Luzes de Aurora</h3>
+<span class="muted small">2023</span>
+<span class="small">Nota 6,3 · 2 avaliações de demonstração</span>
+</a></li>
+<li class="card" data-type="ANIME"><a href="obra/cronicas-de-kagura-demo/">
+<div><span class="badge">Anime</span><span class="badge demo">Dados de demonstração</span></div>
+<h3>Crônicas de Kagura</h3>
+<span class="muted small">2022</span>
+<span class="small">Nota 8,0 · 1 avaliação de demonstração</span>
+</a></li>
+<li class="card" data-type="GAME"><a href="obra/ecos-de-valdris-demo/">
+<div><span class="badge">Jogo</span><span class="badge demo">Dados de demonstração</span></div>
+<h3>Ecos de Valdris</h3>
+<span class="muted small">2024</span>
+<span class="small">Nota 7,5 · 2 avaliações de demonstração</span>
+</a></li>
+<li class="card" data-type="SERIES"><a href="obra/fronteira-silenciosa-demo/">
+<div><span class="badge">Série</span><span class="badge demo">Dados de demonstração</span></div>
+<h3>Fronteira Silenciosa</h3>
+<span class="muted small">2021</span>
+<span class="small">Nota 9,0 · 1 avaliação de demonstração</span>
+</a></li>
+<li class="card" data-type="MANGA"><a href="obra/laminas-de-sakura-demo/">
+<div><span class="badge">Mangá</span><span class="badge demo">Dados de demonstração</span></div>
+<h3>Lâminas de Sakura</h3>
+<span class="muted small">2020</span>
+<span class="small">Nota 8,5 · 1 avaliação de demonstração</span>
+</a></li>
+<li class="card" data-type="BOOK"><a href="obra/o-jardim-das-horas-demo/">
+<div><span class="badge">Livro</span><span class="badge demo">Dados de demonstração</span></div>
+<h3>O Jardim das Horas</h3>
+<span class="muted small">2019</span>
+<span class="small">Nota 7,5 · 1 avaliação de demonstração</span>
+</a></li>
+</ul>
+</main>
+<footer><div class="wrap">Retrato do catálogo em 30/11/2026. Nada digitado aqui é enviado ou salvo.</div></footer>
+<script src="./filtro.js"></script>
+</body>
+</html>
