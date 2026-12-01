@@ -4,74 +4,83 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Verdikt — demo</title>
+<meta name="description" content="Demo somente leitura do Verdikt: avaliações que mostram qual experiência sustenta cada opinião.">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23e8b84b'/%3E%3Cpath d='M4 4l4 8 4-8' fill='none' stroke='%231a1405' stroke-width='2'/%3E%3C/svg%3E">
+<title>Verdikt — demo do catálogo</title>
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="./">Verdikt</a><span class="tag">demo somente leitura</span></div></header>
-<div class="notice"><div class="wrap">Esta é uma vitrine estática: não há login, busca em catálogos externos nem gravação de notas. Itens com o selo “Dados de demonstração” são fictícios.</div></div>
-<main class="wrap">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap bar"><a class="logo" href="./">Verdikt</a><span class="label">demo somente leitura</span></div>
+<div class="notice"><p class="wrap">Sem login nem gravação. “Dados de demonstração” são fictícios.</p></div></header>
+<main class="wrap" id="conteudo">
 <h1>Catálogo</h1>
-<p class="muted">9 obras no retrato atual.</p>
-<div class="filters"><button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="SERIES" aria-pressed="false">Série</button><button type="button" data-filter="MOVIE" aria-pressed="false">Filme</button><button type="button" data-filter="ANIME" aria-pressed="false">Anime</button><button type="button" data-filter="GAME" aria-pressed="false">Jogo</button><button type="button" data-filter="MANGA" aria-pressed="false">Mangá</button><button type="button" data-filter="BOOK" aria-pressed="false">Livro</button></div>
+<p class="lead">Cada avaliação mostra <strong>qual experiência sustenta a opinião</strong>.</p>
+<div class="tools" hidden>
+<input type="search" id="busca" aria-label="Buscar no catálogo" placeholder="Buscar por título ou tipo" autocomplete="off">
+<div class="filters" role="group" aria-label="Filtrar por tipo"><button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="SERIES" aria-pressed="false">Série</button><button type="button" data-filter="MOVIE" aria-pressed="false">Filme</button><button type="button" data-filter="ANIME" aria-pressed="false">Anime</button><button type="button" data-filter="GAME" aria-pressed="false">Jogo</button><button type="button" data-filter="MANGA" aria-pressed="false">Mangá</button><button type="button" data-filter="BOOK" aria-pressed="false">Livro</button></div>
+</div>
+<p class="status label" role="status"><span id="contagem">9 obras</span> · 8 avaliações demo</p>
+<div class="empty" id="vazio" hidden><p>Nenhuma obra deste retrato combina com a busca e o filtro.</p><button type="button" id="limpar">Limpar busca</button></div>
 <ul class="grid">
-<li class="card" data-type="SERIES"><a href="obra/modern-family/">
-<div><span class="badge">Série</span></div>
-<h3>Modern Family</h3>
-<span class="muted small">2009</span>
-<span class="small"><span class="muted">Sem avaliações</span></span>
+<li data-type="MOVIE" data-q="as ultimas luzes de aurora  filme"><a href="obra/as-ultimas-luzes-de-aurora-demo/">
+<span class="score">6,3</span>
+<span class="label">Filme · 2023</span>
+<h2 style="font-size:1.25rem">As Últimas Luzes de Aurora</h2>
+<span class="meta"><span>2 avaliações · Quiz</span><span class="tag demo">Dados de demonstração</span></span>
 </a></li>
-<li class="card" data-type="MOVIE"><a href="obra/plano-em-familia/">
-<div><span class="badge">Filme</span></div>
-<h3>Plano em Família</h3>
-<span class="muted small">2023</span>
-<span class="small"><span class="muted">Sem avaliações</span></span>
+<li data-type="ANIME" data-q="cronicas de kagura  anime"><a href="obra/cronicas-de-kagura-demo/">
+<span class="score">8,0</span>
+<span class="label">Anime · 2022</span>
+<h2 style="font-size:1.25rem">Crônicas de Kagura</h2>
+<span class="meta"><span>1 avaliação · Quiz</span><span class="tag demo">Dados de demonstração</span></span>
 </a></li>
-<li class="card" data-type="MOVIE"><a href="obra/plano-em-familia-2/">
-<div><span class="badge">Filme</span></div>
-<h3>Plano em Família 2</h3>
-<span class="muted small">2025</span>
-<span class="small"><span class="muted">Sem avaliações</span></span>
+<li data-type="GAME" data-q="ecos de valdris  jogo"><a href="obra/ecos-de-valdris-demo/">
+<span class="score">7,5</span>
+<span class="label">Jogo · 2024</span>
+<h2 style="font-size:1.25rem">Ecos de Valdris</h2>
+<span class="meta"><span>2 avaliações · Aprofundada</span><span class="tag demo">Dados de demonstração</span></span>
 </a></li>
-<li class="card" data-type="MOVIE"><a href="obra/as-ultimas-luzes-de-aurora-demo/">
-<div><span class="badge">Filme</span><span class="badge demo">Dados de demonstração</span></div>
-<h3>As Últimas Luzes de Aurora</h3>
-<span class="muted small">2023</span>
-<span class="small">Nota 6,3 · 2 avaliações de demonstração</span>
+<li data-type="SERIES" data-q="fronteira silenciosa  serie"><a href="obra/fronteira-silenciosa-demo/">
+<span class="score">9,0</span>
+<span class="label">Série · 2021</span>
+<h2 style="font-size:1.25rem">Fronteira Silenciosa</h2>
+<span class="meta"><span>1 avaliação · Aprofundada</span><span class="tag demo">Dados de demonstração</span></span>
 </a></li>
-<li class="card" data-type="ANIME"><a href="obra/cronicas-de-kagura-demo/">
-<div><span class="badge">Anime</span><span class="badge demo">Dados de demonstração</span></div>
-<h3>Crônicas de Kagura</h3>
-<span class="muted small">2022</span>
-<span class="small">Nota 8,0 · 1 avaliação de demonstração</span>
+<li data-type="MANGA" data-q="laminas de sakura  manga"><a href="obra/laminas-de-sakura-demo/">
+<span class="score">8,5</span>
+<span class="label">Mangá · 2020</span>
+<h2 style="font-size:1.25rem">Lâminas de Sakura</h2>
+<span class="meta"><span>1 avaliação · Quiz</span><span class="tag demo">Dados de demonstração</span></span>
 </a></li>
-<li class="card" data-type="GAME"><a href="obra/ecos-de-valdris-demo/">
-<div><span class="badge">Jogo</span><span class="badge demo">Dados de demonstração</span></div>
-<h3>Ecos de Valdris</h3>
-<span class="muted small">2024</span>
-<span class="small">Nota 7,5 · 2 avaliações de demonstração</span>
+<li data-type="BOOK" data-q="o jardim das horas  livro"><a href="obra/o-jardim-das-horas-demo/">
+<span class="score">7,5</span>
+<span class="label">Livro · 2019</span>
+<h2 style="font-size:1.25rem">O Jardim das Horas</h2>
+<span class="meta"><span>1 avaliação · Declarada</span><span class="tag demo">Dados de demonstração</span></span>
 </a></li>
-<li class="card" data-type="SERIES"><a href="obra/fronteira-silenciosa-demo/">
-<div><span class="badge">Série</span><span class="badge demo">Dados de demonstração</span></div>
-<h3>Fronteira Silenciosa</h3>
-<span class="muted small">2021</span>
-<span class="small">Nota 9,0 · 1 avaliação de demonstração</span>
+<li data-type="SERIES" data-q="modern family  serie"><a href="obra/modern-family/">
+<span class="score none" aria-label="Sem nota">—</span>
+<span class="label">Série · 2009</span>
+<h2 style="font-size:1.25rem">Modern Family</h2>
+<span class="meta"><span>Sem avaliações</span></span>
 </a></li>
-<li class="card" data-type="MANGA"><a href="obra/laminas-de-sakura-demo/">
-<div><span class="badge">Mangá</span><span class="badge demo">Dados de demonstração</span></div>
-<h3>Lâminas de Sakura</h3>
-<span class="muted small">2020</span>
-<span class="small">Nota 8,5 · 1 avaliação de demonstração</span>
+<li data-type="MOVIE" data-q="plano em familia the family plan filme"><a href="obra/plano-em-familia/">
+<span class="score none" aria-label="Sem nota">—</span>
+<span class="label">Filme · 2023</span>
+<h2 style="font-size:1.25rem">Plano em Família</h2>
+<span class="meta"><span>Sem avaliações</span></span>
 </a></li>
-<li class="card" data-type="BOOK"><a href="obra/o-jardim-das-horas-demo/">
-<div><span class="badge">Livro</span><span class="badge demo">Dados de demonstração</span></div>
-<h3>O Jardim das Horas</h3>
-<span class="muted small">2019</span>
-<span class="small">Nota 7,5 · 1 avaliação de demonstração</span>
+<li data-type="MOVIE" data-q="plano em familia 2 the family plan 2 filme"><a href="obra/plano-em-familia-2/">
+<span class="score none" aria-label="Sem nota">—</span>
+<span class="label">Filme · 2025</span>
+<h2 style="font-size:1.25rem">Plano em Família 2</h2>
+<span class="meta"><span>Sem avaliações</span></span>
 </a></li>
 </ul>
 </main>
-<footer><div class="wrap">Retrato do catálogo em 30/11/2026. Nada digitado aqui é enviado ou salvo.</div></footer>
-<script src="./filtro.js"></script>
+<footer><div class="wrap">Retrato do catálogo em 01/12/2026. Nada digitado aqui é enviado ou salvo.</div></footer>
+<script src="./app.js"></script>
 </body>
 </html>
